@@ -11,13 +11,13 @@ Mon approche est simple : **comprendre les problèmes, concevoir des solutions p
 
 ---
 
-## 🚀 À propos de moi
+##  À propos de moi
 
 Mon parcours académique m'a permis de développer une approche multidisciplinaire :
 
-- 🎓 **Physique-Chimie** — Faculté des Sciences et Techniques : rigueur scientifique et raisonnement analytique.
-- 💻 **Analyse Programmation** — Premières bases en algorithmique, logique informatique et résolution de problèmes.
-- 🧑‍💻 **Génie Logiciel** — ESGAE : approfondissement du développement logiciel, de la conception et des méthodes de construction d'applications.
+**Physique-Chimie** — Faculté des Sciences et Techniques : rigueur scientifique et raisonnement analytique.
+**Analyse Programmation** — Premières bases en algorithmique, logique informatique et résolution de problèmes.
+**Génie Logiciel** — ESGAE : approfondissement du développement logiciel, de la conception et des méthodes de construction d'applications.
 
 Je m'intéresse particulièrement à :
 - Le développement d'applications et de plateformes web.
@@ -30,7 +30,7 @@ Mon objectif : devenir un professionnel polyvalent, capable de participer aussi 
 
 ---
 
-## 🛠️ Technologies et environnement technique
+## Technologies et environnement technique
 
 ### Langages de programmation
 - Python
@@ -50,7 +50,7 @@ Mon objectif : devenir un professionnel polyvalent, capable de participer aussi 
 - Modélisation avec Merise
 
 ### Outils et environnements
-- Debian GNU/Linux
+- Debian GNU/Linux et Windows OS
 - Git & GitHub
 - Docker & Docker Compose
 - Visual Studio Code
@@ -61,7 +61,7 @@ Mon objectif : devenir un professionnel polyvalent, capable de participer aussi 
 
 ---
 
-## 💡 Projets
+## Projets
 
 Je privilégie les projets qui partent d'un besoin réel et qui permettent de mettre en pratique les compétences acquises.
 
@@ -80,9 +80,9 @@ L'objectif est de faciliter la gestion des organisations, des utilisateurs et de
 - Développement et validation par des tests unitaires et d'intégration.
 - Réflexion sur la sécurité et la gestion multi-organisations.
 
-🔗 [Voir le dépôt GitHub — LaboSaaS](https://github.com/amo-dev1226/LaboSaaS)
+ [Voir le dépôt GitHub — LaboSaaS](https://github.com/amo-dev1226/LaboSaaS)
 
-### 2. 🚀 WIYAPERF — Orientation et insertion professionnelle
+### 2. WIYAPERF — Orientation et insertion professionnelle
 
 **Une initiative tournée vers l'accompagnement, l'orientation et le développement du potentiel des jeunes.**
 
@@ -98,7 +98,7 @@ Axes de travail :
 
 *Projet en développement.*
 
-### 3. 💻 Travaux pratiques et expérimentations techniques
+### 3. Travaux pratiques et expérimentations techniques
 
 Des exercices et expérimentations destinés à consolider mes fondamentaux en informatique.
 
@@ -114,7 +114,7 @@ Domaines explorés :
 
 ---
 
-## 🎯 Ma vision professionnelle
+##  Ma vision professionnelle
 
 Je construis progressivement un profil qui associe :
 
@@ -127,7 +127,7 @@ Je construis progressivement un profil qui associe :
 
 ---
 
-## 📈 Apprentissage continu
+##  Apprentissage continu
 
 Je considère chaque projet comme une occasion de progresser.
 
@@ -140,20 +140,20 @@ Actuellement, je concentre mes efforts sur :
 
 ---
 
-## 🤝 Collaborations
+## Collaborations
 
 Je suis ouvert aux échanges, aux collaborations techniques, aux projets innovants et aux opportunités de stage dans les domaines du développement logiciel et des systèmes d'information.
 
 **Construisons des solutions utiles. Apprenons en pratiquant. Progressons en partageant.**
 
-📍 Brazzaville, République du Congo
+Brazzaville, République du Congo
 
-🔗 **GitHub :** [amo-dev1226](https://github.com/amo-dev1226)
+ **GitHub :** [amo-dev1226](https://github.com/amo-dev1226)
 
-📧 **Email :** amonabaulien@gmail.com
+ **Email :** amonabaulien@gmail.com
 
 ---
 
-⭐ *Merci de visiter mon profil GitHub !*
+*Merci de visiter mon profil GitHub !*
 
 
