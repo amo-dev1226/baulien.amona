@@ -1,5 +1,5 @@
 # baulien.amona
-Portofolio Software Engineer &amp; Créateur d'expériences numériques  | Développeur Full-Stack# 👋 Bonjour, je suis Baulien Amona
+Portofolio Software Engineer &amp; Créateur d'expériences numériques  | Développeur Full-Stack# Bonjour, je suis Baulien Amona
 
 ### Étudiant en Génie Logiciel | Développement logiciel • Systèmes d'information • Gestion de projets IT
 
